@@ -1,0 +1,31 @@
+Huffman coding test file.
+Huffman coding test file.
+Huffman coding test file.
+
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+
+AAAAAAABBBBBCCCCDDDEEE
+AAAAAAABBBBBCCCCDDDEEE
+AAAAAAABBBBBCCCCDDDEEE
+
+Data compression is useful.
+Data compression is useful.
+Data compression is very, very useful!
+
+Random sequence:
+xqz xqz xqz xqz xqz
+mnbvcxzlkjhgfdsapoiuytrewq
+11223344556677889900
+!!! ??? ### $$$ %%% ^^^ &&& ***
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed sed sed sed sed sed sed sed sed sed sed.
+
+Edge-case characters:
+Tabs	and	spaces    and    more spaces.
+Newlines follow below:
+
+
+End of file marker >>> EOF <<<
